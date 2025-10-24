@@ -1,0 +1,85 @@
+import "package:flutter/widgets.dart";
+
+class S {
+  const S._();
+
+  static const S _instance = S._();
+
+  static S of(BuildContext context) => _instance;
+
+  String get appTitle => 'Dart Tracker';
+  String get homeIntro => 'Controla tu progreso en dardos de forma local.';
+  String get newMatch => 'Nueva partida';
+  String get players => 'Jugadores';
+  String get history => 'HistÃ³rico';
+  String get analytics => 'AnalÃ­ticas';
+  String get settings => 'Ajustes';
+  String get lastMatches => 'Ã�!ltimas partidas';
+  String get noMatches => 'Sin partidas registradas';
+  String get addPlayer => 'AÃ±adir jugador';
+  String get editPlayer => 'Editar jugador';
+  String get playerName => 'Nombre';
+  String get nickname => 'Apodo';
+  String get throwingHand => 'Mano de lanzamiento';
+  String get rightHanded => 'Diestro';
+  String get leftHanded => 'Zurdo';
+  String get save => 'Guardar';
+  String get cancel => 'Cancelar';
+  String get delete => 'Eliminar';
+  String get searchPlayers => 'Buscar jugadores';
+  String get playerStats => 'EstadÃ­sticas';
+  String get lastResults => 'Ã�!ltimos resultados';
+  String get startMatchWithPlayer => 'Iniciar partida con este jugador';
+  String get gameType => 'Tipo de juego';
+  String get playersSelection => 'SelecciÃ³n de jugadores';
+  String get options => 'Opciones';
+  String get startingScore => 'PuntuaciÃ³n inicial';
+  String get legsToWin => 'NÃºmero de legs';
+  String get whoStarts => 'QuiÃ©n empieza';
+  String get random => 'Aleatorio';
+  String get begin => 'Comenzar';
+  String get next => 'Siguiente';
+  String get totalScore => 'Total';
+  String get remaining => 'Restante';
+  String get undo => 'Deshacer';
+  String get bust => 'Bust';
+  String get finishLeg => 'Finalizar leg';
+  String get finishMatch => 'Finalizar partida';
+  String get confirm => 'Confirmar';
+  String get exportData => 'Exportar datos';
+  String get exportJson => 'Exportar JSON';
+  String get exportCsv => 'Exportar CSV';
+  String get importData => 'Importar datos';
+  String get resetData => 'Resetear datos';
+  String get theme => 'Tema';
+  String get themeSystem => 'Sistema';
+  String get themeLight => 'Claro';
+  String get themeDark => 'Oscuro';
+  String get requireDoubleOut => 'Exigir doble para cerrar';
+  String get stats3DartAvg => 'Promedio 3 dardos';
+  String get statsFirst9Avg => 'First 9 Avg';
+  String get statsCheckout => 'Checkout %';
+  String get statsConsistency => 'Consistencia';
+  String get statsHighestScore => 'MÃ�!xima';
+  String get statsBestLeg => 'Mejor leg (dardos)';
+  String get filters => 'Filtros';
+  String get chartAverages => 'EvoluciÃ³n promedio 3 dardos';
+  String get chartCheckout => 'Checkout por evento';
+  String get chartHeatmap => 'DistribuciÃ³n de puntuaciones';
+  String get confirmDeletePlayer => 'Â�?Eliminar jugador?';
+  String get confirmReset => 'Â�?Seguro que quieres borrar todos los datos? Esta acciÃ³n es irreversible.';
+  String get accept => 'Aceptar';
+  String get close => 'Cerrar';
+  String get ok => 'OK';
+  String get dartsUsedLabel => 'Dardos utilizados';
+  String get attempts => 'Intentos';
+  String get noData => 'Sin datos disponibles';
+  String get dateRange => 'Rango de fechas';
+  String get doubleOutRequired => 'Se requiere doble para cerrar';
+  String get exportSuccess => 'ExportaciÃ³n completada';
+  String get importSuccess => 'ImportaciÃ³n completada';
+  String get resetSuccess => 'Datos eliminados';
+  String scoreLabel(int playerIndex) => 'PuntuaciÃ³n jugador ${playerIndex + 1}';
+  String legLabel(int index) => 'Leg ${index + 1}';
+}
+
